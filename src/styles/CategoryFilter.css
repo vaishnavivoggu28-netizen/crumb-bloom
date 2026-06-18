@@ -1,0 +1,11 @@
+.category-filter { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 28px; }
+.cat-btn {
+  padding: 9px 22px; border-radius: 50px; font-size: 0.88rem; font-weight: 500;
+  border: 1.5px solid var(--border); color: var(--text-muted); background: var(--card-bg);
+  transition: var(--transition); display: flex; align-items: center; gap: 6px;
+}
+.cat-btn:hover { border-color: var(--brown); color: var(--brown); background: var(--cream-dark); }
+.cat-btn.active {
+  background: var(--brown); color: var(--cream); border-color: var(--brown); font-weight: 600;
+}
+.cat-btn .cat-icon { font-size: 1rem; }

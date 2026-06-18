@@ -1,0 +1,8 @@
+.star-rating { display: flex; gap: 4px; }
+.star-btn {
+  font-size: 1.6rem; transition: transform 0.15s ease;
+  filter: grayscale(1); opacity: 0.4;
+}
+.star-btn.filled { filter: none; opacity: 1; color: var(--gold); }
+.star-btn:hover { transform: scale(1.2); }
+.star-rating-display { color: var(--gold); letter-spacing: 2px; }

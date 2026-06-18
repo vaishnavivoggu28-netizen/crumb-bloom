@@ -1,0 +1,17 @@
+.skeleton-card {
+  background: var(--card-bg); border-radius: var(--radius); border: 1px solid var(--border); overflow: hidden;
+}
+.skeleton {
+  background: linear-gradient(90deg, var(--cream-dark) 25%, var(--cream-mid) 50%, var(--cream-dark) 75%);
+  background-size: 600px 100%;
+  animation: shimmer 1.4s infinite;
+  border-radius: 6px;
+}
+.skel-img { height: 160px; border-radius: 0; }
+.skel-body { padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+.skel-title { height: 18px; width: 70%; }
+.skel-desc { height: 12px; width: 90%; }
+.skel-desc2 { height: 12px; width: 60%; }
+.skel-footer { display: flex; justify-content: space-between; align-items: center; padding: 0 18px 18px; }
+.skel-price { height: 20px; width: 60px; }
+.skel-btn { height: 36px; width: 90px; border-radius: 50px; }
